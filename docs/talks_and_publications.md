@@ -24,13 +24,16 @@
 * Rebecca Welkens, 'Fälschungen im Museum: Angewandte Künste in den Mittheilungen des Internationalen Museenverbands‘, Angewandte Künste – Aktuelle Perspektiven auf ein vielgestaltiges Forschungsfeld (conference), October 28–30, 2026, Braunschweig, Herzog Anton Ulrich Museum
 
 ## Publications
-* Cara Signe Hoppe: „Fälschungen und Netzwerke – Die 'Mittheilungen des Museen-Verbandes' und Fälschungsnetzwerke im 20. Jahrhundert (ForNet)“, arthistoricum.net, 18.12.2024, https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet.
+* Cara Signe Hoppe: „Fälschungen und Netzwerke – Die ‚Mittheilungen des Museen-Verbandes‘ und Fälschungsnetzwerke im 20. Jahrhundert (ForNet)“, in: arthistoricum.net, 18.12.2024, https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet.
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: “Forgeries and Networks (ForNet): data transformations”, DH Lab, 27.06.2025, https://dhlab.hypotheses.org/7237.
+* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: „Forgeries and Networks (ForNet): data transformations“, in: DH Lab, 27.06.2025, https://dhlab.hypotheses.org/7237.
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: „Archivrecherchen, Quellen- und Netzwerkanalysen: Erste Einblicke in das DFG-Projekt ‚ForNet – Fälschungen und Netzwerke‘“, arthistoricum.net, 01.12.2025, https://blog.arthistoricum.net/beitrag/2025/12/01/archivrecherchen-quellen-und-netzwerkanalysen-erste-einblicke.
+* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: „Archivrecherchen, Quellen- und Netzwerkanalysen: Erste Einblicke in das DFG-Projekt ‚ForNet – Fälschungen und Netzwerke‘“, in: arthistoricum.net, 01.12.2025, https://blog.arthistoricum.net/beitrag/2025/12/01/archivrecherchen-quellen-und-netzwerkanalysen-erste-einblicke.
 
-* Jaap Geraerts and Demival Vasques Filho: Tracing counterfeit practices through network analysis: “Forgeries and Networks. The Mittheilungen des Museen-Verbandes and Forgery Networks in the 20th century” (ForNet), L.I.S.A. Wissenschaftsportal Gerda Henkel Stiftung, 19.09.26, https://lisa.gerda-henkel-stiftung.de/kunstfaelschungen_digital_humanities.
+* Jaap Geraerts, Demival Vasques Filho: „Tracing counterfeit practices through network analysis: ‚Forgeries and Networks. The Mittheilungen des Museen-Verbandes and Forgery Networks in the 20th century‘ (ForNet)“, in: L.I.S.A. Wissenschaftsportal Gerda Henkel Stiftung, 19.09.2026, https://lisa.gerda-henkel-stiftung.de/kunstfaelschungen_digital_humanities.
+
+* Henry Keazor: „Kunstfälschungs-Forschung und Digital Humanities“, in: Kunstgeschichte im digitalen Zeitalter: Lehre – Forschung – Dissemination. Texte für Maria Effinger, hrsg. vom Beirat arthistoricum, Heidelberg 2026, S. 103–123.
+
 
 
 ## Poster
