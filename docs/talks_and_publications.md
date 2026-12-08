@@ -23,6 +23,13 @@
 
 * Rebecca Welkens, 'Fälschungen im Museum: Angewandte Künste in den Mittheilungen des Internationalen Museenverbands‘, Angewandte Künste – Aktuelle Perspektiven auf ein vielgestaltiges Forschungsfeld (conference), October 28–30, 2026, Braunschweig, Herzog Anton Ulrich Museum
 
+* Jaap Geraerts and Thorsten Wübbena, ‘Forgeries and Networks – The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century’, February 5, 2026, Frankfurt am Main, Goethe-Universität
+
+* Jaap Geraerts and Rebecca Welkens, ‘Forgeries and Networks (ForNet): The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century’, March 18, 2026, Munich, Zentralinstitut für Kunstgeschichte
+
+*  Jaap Geraerts and Demival Vasques Filho, ‘Disclosing Counterfeit Networks: The International Association of Museum Officials in Defence Against Counterfeiting and Improper Trade Practices, c. 1900–1945’, July 21, 2026, Turin, Historical Network Research conference
+
+
 ## Publications
 * Cara Signe Hoppe: „Fälschungen und Netzwerke – Die ‚Mittheilungen des Museen-Verbandes‘ und Fälschungsnetzwerke im 20. Jahrhundert (ForNet)“, in: arthistoricum.net, 18.12.2024, https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet.
 
