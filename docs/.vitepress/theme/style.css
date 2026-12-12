@@ -146,3 +146,37 @@ ul.property-list {
   display: block;
   margin: 4px 0;
 }
+
+/* ------------------------------------------------------------------ */
+/* Top navigation                                                      */
+/* ------------------------------------------------------------------ */
+
+/* Slightly larger and bolder menu entries (Project, Research, Data). */
+.VPNavBar .VPNavBarMenu .VPNavBarMenuLink,
+.VPNavBar .VPNavBarMenu .VPFlyout .text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.VPNavBar .VPNavBarMenu .VPNavBarMenuLink,
+.VPNavBar .VPNavBarMenu .VPFlyout .button {
+  padding: 0 14px;
+}
+
+/* Show the separator line below the navigation on the home page too. */
+.VPNavBar.home .divider-line {
+  background-color: var(--vp-c-gutter) !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Home page                                                           */
+/* ------------------------------------------------------------------ */
+
+/* Let the title, subtitle and funding note run wider than the default 576px. */
+@media (min-width: 640px) {
+  .VPHero .main .name,
+  .VPHero .main .text,
+  .VPHero .main .tagline {
+    max-width: 900px;
+  }
+}
