@@ -32,11 +32,11 @@ you just unpacked:
 
     cd <path/to/directory>
 
-Then also download data repository
-[here](https://github.com/Forgeries-and-Networks/scripts/archive/refs/heads/master.zip)
+Then also download the data repository
+[here](https://github.com/Forgeries-and-Networks/data/archive/HEAD.zip)
 to a directory `data/` or use git clone instead:
 
-    git clone https://github.com/Forgeries-and-Networks/scripts.git ./data
+    git clone https://github.com/Forgeries-and-Networks/data.git ./data
 
 Now start neo4j with the following command
 

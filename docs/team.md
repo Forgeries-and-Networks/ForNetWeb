@@ -1,6 +1,7 @@
 # Team
 
-![Group photo](/public/images/group_photo.jpg)
+![Group photo of the ForNet team](/images/group_photo.webp)
+
 ---
 
 From left to right: Demival Vasques Filho, Henry Keazor, Thorsten Wübbena, Rebecca Welkens, Jaap Geraerts

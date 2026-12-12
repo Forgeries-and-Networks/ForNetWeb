@@ -49,4 +49,4 @@ Diese Website setzt keine Cookies, kein Tracking und keine Analysewerkzeuge ein.
 
 Beim Aufruf der Seiten verarbeitet der Hosting-Anbieter GitHub technisch notwendige Daten, insbesondere die IP-Adresse. Diese Daten werden zur Auslieferung der Website und zur Gewährleistung der Sicherheit verwendet. Dabei kann eine Übermittlung in die USA stattfinden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. e bzw. f DSGVO. Weitere Informationen enthält das [GitHub Privacy Statement](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-Informationen zu Ihren Rechten als betroffene Person sowie die Kontaktdaten der oder des Datenschutzbeauftragten finden Sie in der [Datenschutzerklärung des IEG](https://www.ieg-mainz.de/).
+Informationen zu Ihren Rechten als betroffene Person sowie die Kontaktdaten der oder des Datenschutzbeauftragten finden Sie in der [Datenschutzerklärung des IEG](https://www.ieg-mainz.de/datenschutzerklaerung/).

@@ -6,6 +6,9 @@ export default defineConfig({
   description: "Website of the ForNet project",
   base: "/ForNetWeb/",
   ignoreDeadLinks: 'localhostLinks',
+  // The widget test page is only needed during development (`npm run docs:dev`)
+  // and is not published with `npm run docs:build`.
+  srcExclude: process.argv.includes('build') ? ['test.md'] : [],
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -22,6 +25,7 @@ export default defineConfig({
           { text: 'Talks and publications', link: '/talks_and_publications'},
           { text: 'Data and scripts', link: '/data_scripts' },
           { text: 'Sources', link: '/sources' },
+          { text: 'Zotero library', link: '/zotero' },
           { text: 'Impressum', link: '/impressum'}
         ]
       }
