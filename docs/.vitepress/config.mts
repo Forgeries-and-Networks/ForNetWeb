@@ -17,8 +17,8 @@ const footerMessage = `
   </span>
   <span class="fornet-footer-line">Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 531800604</span>
   <span class="fornet-footer-line">
-    <a href="${base}impressum.html">Impressum</a> ·
-    <a href="${base}impressum.html#datenschutz">Datenschutz</a>
+    <a href="${base}impressum">Impressum</a> ·
+    <a href="${base}impressum#datenschutz">Datenschutz</a>
   </span>
   <span class="fornet-footer-line">
     Text: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> ·
@@ -32,6 +32,12 @@ export default defineConfig({
   title: 'Forgeries and Networks',
   description: 'ForNet investigates the Mittheilungen des Museen-Verbandes (1899–1939) and the international network of museum officials that exposed art forgeries. A DFG-funded project of IEG Mainz and Heidelberg University.',
   base,
+  // Page URLs without the .html ending (GitHub Pages serves /team as team.html);
+  // old links with .html keep working.
+  cleanUrls: true,
+  // Show when a page was last changed, based on the git history
+  // (the deploy workflow checks out the full history with fetch-depth: 0).
+  lastUpdated: true,
   ignoreDeadLinks: 'localhostLinks',
   // The widget test page is only needed during development (`npm run docs:dev`)
   // and is not published with `npm run docs:build`.
@@ -58,7 +64,7 @@ export default defineConfig({
   transformHead({ pageData, title, description }) {
     const path = pageData.relativePath
       .replace(/(^|\/)index\.md$/, '$1')
-      .replace(/\.md$/, '.html')
+      .replace(/\.md$/, '')
     const url = siteUrl + path
     return [
       ['meta', { property: 'og:title', content: title }],
@@ -115,6 +121,11 @@ export default defineConfig({
 
     search: {
       provider: 'local'
+    },
+
+    lastUpdated: {
+      text: 'Last updated',
+      formatOptions: { dateStyle: 'long' }
     },
 
     socialLinks: [
