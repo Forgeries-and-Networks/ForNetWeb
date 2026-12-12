@@ -125,7 +125,8 @@ export default defineConfig({
 
     lastUpdated: {
       text: 'Last updated',
-      formatOptions: { dateStyle: 'long' }
+      // Always format the date in the site language (en-US), not the visitor's browser language
+      formatOptions: { dateStyle: 'long', forceLocale: true }
     },
 
     socialLinks: [
