@@ -29,6 +29,54 @@ const footerMessage = `
   </span>
 `
 
+// Machine-readable data about people (schema.org JSON-LD) for pages that list
+// `people` and `organizations` in their frontmatter (currently team.md).
+// The build stops with an error if an entry is incomplete or malformed.
+type Org = { type?: string; name: string; url?: string; wikidata?: string; parent?: string }
+type Person = {
+  name: string; givenName: string; familyName: string
+  affiliation: string; orcid: string; wikidata: string; website?: string
+}
+
+function peopleJsonLd(frontmatter: Record<string, any>, page: string) {
+  const orgs: Record<string, Org> = frontmatter.organizations ?? {}
+  const fail = (msg: string): never => { throw new Error(`${page}: ${msg}`) }
+  const wikidataUrl = (id: string) => {
+    if (!/^Q\d+$/.test(id ?? '')) fail(`invalid Wikidata ID "${id}"`)
+    return `https://www.wikidata.org/wiki/${id}`
+  }
+  const organization = (key: string): object => {
+    const o = orgs[key] ?? fail(`unknown organization "${key}"`)
+    return {
+      '@type': o.type ?? 'Organization',
+      name: o.name,
+      ...(o.url && { url: o.url }),
+      ...(o.wikidata && { sameAs: wikidataUrl(o.wikidata) }),
+      ...(o.parent && { parentOrganization: organization(o.parent) })
+    }
+  }
+  const person = (p: Person) => {
+    for (const key of ['name', 'givenName', 'familyName', 'affiliation'] as const) {
+      if (!p[key]) fail(`"${key}" missing for ${p.name ?? 'a person'}`)
+    }
+    if (!/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(p.orcid ?? '')) fail(`invalid ORCID iD for ${p.name}`)
+    const orcid = `https://orcid.org/${p.orcid}`
+    return {
+      '@type': 'Person',
+      '@id': orcid,
+      name: p.name,
+      givenName: p.givenName,
+      familyName: p.familyName,
+      ...(p.website && { url: p.website }),
+      sameAs: [orcid, wikidataUrl(p.wikidata)],
+      affiliation: organization(p.affiliation)
+    }
+  }
+  const data = { '@context': 'https://schema.org', '@graph': frontmatter.people.map(person) }
+  // "<" is escaped so that the JSON cannot end the <script> element early.
+  return JSON.stringify(data).replace(/</g, '\\u003c')
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'en-US',
@@ -64,17 +112,22 @@ export default defineConfig({
   ],
 
   // Page-specific social media metadata (title, description, URL)
+  // and, where the frontmatter lists people, structured data about them
   transformHead({ pageData, title, description }) {
     const path = pageData.relativePath
       .replace(/(^|\/)index\.md$/, '$1')
       .replace(/\.md$/, '')
     const url = siteUrl + path
-    return [
+    const head: [string, Record<string, string>, string?][] = [
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
       ['meta', { property: 'og:url', content: url }],
       ['link', { rel: 'canonical', href: url }]
     ]
+    if (pageData.frontmatter.people) {
+      head.push(['script', { type: 'application/ld+json' }, peopleJsonLd(pageData.frontmatter, pageData.relativePath)])
+    }
+    return head
   },
 
   themeConfig: {
