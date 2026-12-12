@@ -17,8 +17,8 @@ const footerMessage = `
   </span>
   <span class="fornet-footer-line">Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 531800604</span>
   <span class="fornet-footer-line">
-    <a href="${base}impressum">Impressum</a> ·
-    <a href="${base}impressum#datenschutz">Datenschutz</a>
+    <a href="${base}legal-notice">Legal notice</a> ·
+    <a href="${base}legal-notice#privacy-policy">Privacy policy</a>
   </span>
   <span class="fornet-footer-line">
     Text: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> ·
