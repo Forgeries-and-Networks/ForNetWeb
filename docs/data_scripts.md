@@ -1,4 +1,8 @@
-# Forgeries and Networks (data & scripts)
+---
+description: How to download and explore the ForNet research data – Neo4j setup with Docker, alternative formats (GraphML, RDF, JSON) and the data model.
+---
+
+# Data and scripts
 
 This is a quick guide to get started with the project's data. We also provide a
 set of scripts to get you started with some of the dependencies and tools.
@@ -13,7 +17,7 @@ We also provide a number of alternative formats to get you started with other
 software tools.
 
 
-# Getting started
+## Getting started
 
 The workflow depends on [docker](https://www.docker.com). Make sure it is
 installed for your platform of choice (Linux, Mac or Windows should all work).
@@ -25,41 +29,51 @@ Download the scripts repository
 and unpack it to a directory of your choice. Alternatively clone the repository
 if you have git installed:
 
-    git clone https://github.com/Forgeries-and-Networks/scripts.git
+```bash
+git clone https://github.com/Forgeries-and-Networks/scripts.git
+```
 
 Then use a terminal (CMD on Windows should work) and navigate to the directory
 you just unpacked:
 
-    cd <path/to/directory>
+```bash
+cd <path/to/directory>
+```
 
 Then also download the data repository
 [here](https://github.com/Forgeries-and-Networks/data/archive/HEAD.zip)
 to a directory `data/` or use git clone instead:
 
-    git clone https://github.com/Forgeries-and-Networks/data.git ./data
+```bash
+git clone https://github.com/Forgeries-and-Networks/data.git ./data
+```
 
-Now start neo4j with the following command
+Now start Neo4j with the following command
 
-    ./run.sh neo4j
+```bash
+./run.sh neo4j
+```
 
 This will take a couple of minutes after which you should be able to access
-http://localhost:7474 with your browser. In the neo4j web UI, select 'No
+http://localhost:7474 with your browser. In the Neo4j web UI, select 'No
 authentication' and click "Connect".
 
-Once you see the neo4j web interface, open a second terminal and import the
+Once you see the Neo4j web interface, open a second terminal and import the
 actual data
 
-    ./run.sh import <dataset>
+```bash
+./run.sh import <dataset>
+```
 
 There are currently two datasets, "full" (fully annotated version) and
 "raw" (the raw facts without annotations). This will take roughly a minute.
-After it finished, you should see the data in the neo4j web interface at
+After it finished, you should see the data in the Neo4j web interface at
 http://localhost:7474
 
 
-# Other formats
+## Other formats
 
-The neo4j gives you access to the data the same way as the research team was
+Neo4j gives you access to the data the same way as the research team was
 working on it. For your convenience, this repository contains a number of
 alternative formats and the code to produce them, see the `formats/` directory.
 
@@ -77,11 +91,39 @@ with your browser and log in with username `admin` and password `1234`. You can
 then upload the `.ttl` files into a dataset and query the data with SPARQL.
 
 
-# Generating the formats
+## Generating the formats
 
-To generate the formats yourself, start neo4j and import the data (see above),
+To generate the formats yourself, start Neo4j and import the data (see above),
 then install [uv](https://docs.astral.sh/uv/) on your machine and run
 
-    ./run.sh formats <dataset>
+```bash
+./run.sh formats <dataset>
+```
 
 Again, choose between datasets "raw" and "full", see above.
+
+
+## Data model
+
+The tables below document the structure of the graph in the "raw" dataset: the node
+labels and relationship types together with their properties and data types, as exported
+from Neo4j. They are generated from the file
+[`raw.props.json`](/raw.props.json).
+
+### Nodes
+
+<PropertyList
+  url="raw.props.json"
+  scope="nodes"
+/>
+
+### Relationships
+
+::: details Show all relationship types and their properties
+
+<PropertyList
+  url="raw.props.json"
+  scope="relationships"
+/>
+
+:::

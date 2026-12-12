@@ -1,6 +1,10 @@
+---
+description: Aims, methods and funding of ForNet – digital network analysis and archival research on the Mittheilungen des Museen-Verbandes and early 20th-century strategies against art forgery.
+---
+
 # The ForNet project
 
-“Forgeries and Networks – The *Mittheilungen des Museen-Verbandes* and forgery networks in the 20th century” (short: ForNet) is a cooperative project of the [Leibniz Institute of European History Mainz (IEG)](https://www.ieg-mainz.de/en/) and the  [Institut für Europäische Kunstgeschichte (IEK)](https://www.uni-heidelberg.de/fakultaeten/philosophie/zegk/iek/) at the University of Heidelberg.
+“Forgeries and Networks – The *Mittheilungen des Museen-Verbandes* and forgery networks in the 20th century” (short: ForNet) is a cooperative project of the [Leibniz Institute of European History Mainz (IEG)](https://www.ieg-mainz.de/en/) and the [Institut für Europäische Kunstgeschichte (IEK)](https://www.uni-heidelberg.de/fakultaeten/philosophie/zegk/iek/) at Heidelberg University.
 
 The project will use digital tools and methods to assess the detecting and preventive strategies against art forgeries, as implemented in the journal “Mittheilungen des Museen-Verbandes als Manuscript für die Mitglieder”, published between 1899 and 1939 by the “International Association of Museum Officials for the Prevention of Forgeries and Improper Business Practices”. 
 Here, art historians, art dealers and museum employees from the leading museums, collections and sale institutions of their time in Europe and North America published exposed forgeries of ancient to modern art.
@@ -19,10 +23,10 @@ The project’s digital component has several distinct but interlinking goals. F
 
 More information: 
 
-* [ForNet project site, Institute of Art History, University of Heidelberg](https://www.kunst.uni-heidelberg.de/de/forschung/forschungsprojekte/faelschungen-und-netzwerke) -- German  
-    Here, the Institute of Art History at University of Heidelberg informs about ForNet. This page is updated continuously as the project progresses further.
+* [ForNet project site, Institute of Art History, Heidelberg University](https://www.kunst.uni-heidelberg.de/de/forschung/forschungsprojekte/faelschungen-und-netzwerke) -- German  
+    Here, the Institute of Art History at Heidelberg University informs about ForNet. This page is updated continuously as the project progresses further.
 
-* [Press release, University of Heidelberg on ForNet](https://www.uni-heidelberg.de/en/newsroom/research-project-how-experts-exposed-art-forgeries-in-the-early-20th-century), April 19th 2024 -- English  
+* [Press release by Heidelberg University on ForNet](https://www.uni-heidelberg.de/en/newsroom/research-project-how-experts-exposed-art-forgeries-in-the-early-20th-century), April 19th 2024 -- English  
     This press release was published before ForNet launched and informs readers about how and why the project was created, its outline and its goals.
 
 

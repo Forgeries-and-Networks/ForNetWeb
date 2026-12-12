@@ -85,3 +85,64 @@ ul.property-list {
     }
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Footer                                                              */
+/* ------------------------------------------------------------------ */
+
+/* The default theme hides the footer on pages with a sidebar.
+   Show it everywhere so the logos, the funding note and the links to
+   Impressum and Datenschutz are always reachable (also on mobile). */
+/* (!important is needed because the theme's own rule is scoped and more specific.) */
+.VPFooter.has-sidebar {
+  display: block !important;
+}
+
+@media (min-width: 960px) {
+  .VPFooter.has-sidebar {
+    padding-left: calc(var(--vp-sidebar-width) + 32px) !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  .VPFooter.has-sidebar {
+    padding-left: calc((100vw - var(--vp-layout-max-width)) / 2 + var(--vp-sidebar-width) + 32px) !important;
+  }
+}
+
+/* Logos sit on a white strip so they stay legible in dark mode
+   (the DFG logo guidelines also require a white or plain background). */
+.fornet-footer-logos {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px 48px;
+  padding: 16px 24px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.fornet-footer-logos a {
+  display: block;
+  line-height: 0;
+}
+
+.fornet-footer-logos img {
+  display: block;
+  width: auto;
+  max-width: 160px;
+  height: auto;
+}
+
+.fornet-footer-logos img.fornet-logo-dfg {
+  max-width: 200px;
+}
+
+/* The footer message is rendered inside a <p>, so it may only contain
+   inline elements; these spans act as separate lines. */
+.fornet-footer-line {
+  display: block;
+  margin: 4px 0;
+}

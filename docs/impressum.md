@@ -1,3 +1,7 @@
+---
+description: Impressum, Datenschutz und Lizenzen der ForNet-Website (Leibniz-Institut für Europäische Geschichte, Mainz).
+---
+
 # Impressum
 
 ## Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)
@@ -37,7 +41,7 @@ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA
 - **Der Quellcode** der Website steht unter der [MIT-Lizenz](https://github.com/Forgeries-and-Networks/ForNetWeb).
 - **Für die Forschungsdaten** gelten die Lizenzangaben im [Daten-Repository](https://github.com/Forgeries-and-Networks/data).
 
-Die Logos der Universität Heidelberg und des IEG sind von diesen Lizenzen ausgenommen.
+Die Logos der Universität Heidelberg, des IEG und der Deutschen Forschungsgemeinschaft (DFG) sind von diesen Lizenzen ausgenommen.
 
 ## Haftung für Links
 

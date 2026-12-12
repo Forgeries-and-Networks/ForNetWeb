@@ -1,3 +1,7 @@
+---
+description: Heidelberg University Library is ForNet's infrastructure partner for open access publishing and digital research infrastructures.
+---
+
 # Project partners
 
 ## Heidelberg University Library   

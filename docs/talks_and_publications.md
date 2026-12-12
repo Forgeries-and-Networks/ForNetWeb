@@ -1,54 +1,67 @@
+---
+description: Talks, publications, posters and interviews from the ForNet project, newest first.
+---
+
 # Talks and publications
 
+<!--
+  Citation style for this page: The Chicago Manual of Style, 18th edition (2024),
+  bibliography format. Within each section, list entries newest first.
+  English titles in headline-style capitalization, other titles as in the original;
+  the journal title Mittheilungen des Museen-Verbandes in italics; dates as "Month Day, Year".
+-->
+
 ## Talks
-* Jaap Geraerts and Henry Keazor, ‘Le projet de recherche interdisciplinaire «Forgeries and Networks [Faux et réseaux] (ForNet)», Festival de l’histoire de l’art, Château de Fontainebleau, June 7, 2025 (https://www.festivaldelhistoiredelart.fr/programmation/le-projet-de-recherche-interdisciplinaire-forgeries-and-networks-faux-et-reseaux-fornet/)
 
-* Henry Keazor, 'Original oder Fälschung? Strategien zur Entlarvung von Kunstfälschungen, lecture in the context of the series "Dialog im Museum", September 25, 2025, Stuttgart, Mercedes-Benz Museum Stuttgart
+* Welkens, Rebecca. “Fälschungen im Museum: Angewandte Künste in den *Mittheilungen* des Internationalen Museenverbands.” Paper presented at Angewandte Künste: Aktuelle Perspektiven auf ein vielgestaltiges Forschungsfeld, Herzog Anton Ulrich-Museum, Braunschweig, October 28–30, 2026.
 
-* Henry Keazor, 'Was ist falsch an der Fälschung?, keynote lecture in the context of the Österreichischer Kunstsachverständigentag 2025: "Kunst im Visier", September 29, 2025, Wien Museum, Vienna
+* Welkens, Rebecca. “Expertise, Forgeries, and National Positioning: The International Museum Association (c. 1898–1939).” Paper presented at Collecting to Shape and Reflect the Nation, Victoria and Albert Museum, London, October 22–24, 2026.
 
-* Henry Keazor, 'F für fake: Fälschungen in der Kunstgeschichte', lecture, October 9, 2025, Museum Lothar Fischer, Neumarkt
+* Wübbena, Thorsten. “Wer, wo, was, mit wem? Historische Netzwerke erforschen.” Lecture, Tag des offenen Denkmals, Leibniz Institute of European History, Mainz, September 13, 2026.
 
-* Henry Keazor, 'Einmal Fälschung und zurück? Kritische Momente in der Echtheitsprüfung', keynote lecture in the context of the study course "Original, Kopie, Fälschung, Plagiat, Appropriation Art", November 7, 2025, Palais Kinsky, Vienna
+* Geraerts, Jaap, and Demival Vasques Filho. “Disclosing Counterfeit Networks: The International Association of Museum Officials in Defence against Counterfeiting and Improper Trade Practices, c. 1900–1945.” Paper presented at the International Historical Network Research Conference (HNR2026), Turin, July 21, 2026.
 
-* Jaap Geraerts and Thorsten Wübbena, 'Forgeries and Networks – The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century', February 5, 2026, Goethe University, Frankfurt am Main
+* Geraerts, Jaap, and Rebecca Welkens. “Forgeries and Networks (ForNet): The *Mittheilungen des Museen-Verbandes* and Forgery Networks in the 20th Century.” Paper presented at a workshop, Zentralinstitut für Kunstgeschichte, Munich, March 18, 2026.
 
-* Jaap Geraerts and Rebecca Welkens, 'Forgeries and Networks (ForNet): The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century', Workshop, March 18, 2026, Central Institute for Art History (Zentralinstitut für Kunstgeschichte), Munich
+* Geraerts, Jaap, and Thorsten Wübbena. “Forgeries and Networks: The *Mittheilungen des Museen-Verbandes* and Forgery Networks in the 20th Century.” Lecture, Goethe University, Frankfurt am Main, February 5, 2026.
 
-* Jaap Geraerts and Demival Vasques Filho, 'Disclosing Counterfeit Networks: The International Association of Museum Officials in Defence Against Counterfeiting and Improper Trade Practices, c. 1900–1945', International Historical Network Research Conference (HNR2026), July 21, 2026, Turin
+* Keazor, Henry. “Einmal Fälschung und zurück? Kritische Momente in der Echtheitsprüfung.” Keynote lecture, study course “Original, Kopie, Fälschung, Plagiat, Appropriation Art,” Palais Kinsky, Vienna, November 7, 2025.
 
-* Thorsten Wübbena, 'Wer, wo, was, mit wem? – Historische Netzwerke erforschen', Tag des offenen Denkmals, September 13, 2026, Leibniz Institute of European History 
+* Keazor, Henry. “F für fake: Fälschungen in der Kunstgeschichte.” Lecture, Museum Lothar Fischer, Neumarkt, October 9, 2025.
 
-* Rebecca Welkens, 'Expertise, Forgeries, and National Positioning: The International Museum Association (c. 1898–1939)', Collecting to Shape and Reflect the Nation (conference), October 22-24, 2026, London, Victoria and Albert Museum 
+* Keazor, Henry. “Was ist falsch an der Fälschung?” Keynote lecture, Österreichischer Kunstsachverständigentag 2025: Kunst im Visier, Wien Museum, Vienna, September 29, 2025.
 
-* Rebecca Welkens, 'Fälschungen im Museum: Angewandte Künste in den Mittheilungen des Internationalen Museenverbands‘, Angewandte Künste – Aktuelle Perspektiven auf ein vielgestaltiges Forschungsfeld (conference), October 28–30, 2026, Braunschweig, Herzog Anton Ulrich Museum
+* Keazor, Henry. “Original oder Fälschung? Strategien zur Entlarvung von Kunstfälschungen.” Lecture, Dialog im Museum series, Mercedes-Benz Museum, Stuttgart, September 25, 2025.
 
+* Geraerts, Jaap, and Henry Keazor. “Le projet de recherche interdisciplinaire ‘Forgeries and Networks [Faux et réseaux] (ForNet).’” Paper presented at the Festival de l’histoire de l’art, Château de Fontainebleau, June 7, 2025. [https://www.festivaldelhistoiredelart.fr/programmation/le-projet-de-recherche-interdisciplinaire-forgeries-and-networks-faux-et-reseaux-fornet/](https://www.festivaldelhistoiredelart.fr/programmation/le-projet-de-recherche-interdisciplinaire-forgeries-and-networks-faux-et-reseaux-fornet/).
 
 
 ## Publications
-* Cara Signe Hoppe: „Fälschungen und Netzwerke – Die ‚Mittheilungen des Museen-Verbandes‘ und Fälschungsnetzwerke im 20. Jahrhundert (ForNet)“, in: arthistoricum.net, 18.12.2024, https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet.
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: „Forgeries and Networks (ForNet): data transformations“, in: DH Lab, 27.06.2025, https://dhlab.hypotheses.org/7237.
+* Geraerts, Jaap, and Demival Vasques Filho. “Tracing Counterfeit Practices through Network Analysis: ‘Forgeries and Networks: The *Mittheilungen des Museen-Verbandes* and Forgery Networks in the 20th Century’ (ForNet).” L.I.S.A. Wissenschaftsportal Gerda Henkel Stiftung, September 19, 2026. [https://lisa.gerda-henkel-stiftung.de/kunstfaelschungen_digital_humanities](https://lisa.gerda-henkel-stiftung.de/kunstfaelschungen_digital_humanities).
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: „Archivrecherchen, Quellen- und Netzwerkanalysen: Erste Einblicke in das DFG-Projekt ‚ForNet – Fälschungen und Netzwerke‘“, in: arthistoricum.net, 01.12.2025, https://blog.arthistoricum.net/beitrag/2025/12/01/archivrecherchen-quellen-und-netzwerkanalysen-erste-einblicke.
+* Keazor, Henry. “Kunstfälschungs-Forschung und Digital Humanities.” In *Kunstgeschichte im digitalen Zeitalter: Lehre – Forschung – Dissemination; Beiträge aus Anlass des 60. Geburtstags von Maria Effinger*, edited by Beirat arthistoricum. Open Publishing LMU; Buchschmiede, 2026. [https://epub.ub.uni-muenchen.de/130901/](https://epub.ub.uni-muenchen.de/130901/).
 
-* Jaap Geraerts, Demival Vasques Filho: „Tracing counterfeit practices through network analysis: ‚Forgeries and Networks. The Mittheilungen des Museen-Verbandes and Forgery Networks in the 20th century‘ (ForNet)“, in: L.I.S.A. Wissenschaftsportal Gerda Henkel Stiftung, 19.09.2026, https://lisa.gerda-henkel-stiftung.de/kunstfaelschungen_digital_humanities.
+* Geraerts, Jaap, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, and Thorsten Wübbena. “Archivrecherchen, Quellen- und Netzwerkanalysen: Erste Einblicke in das DFG-Projekt ‘ForNet – Fälschungen und Netzwerke.’” *arthistoricum.net* (blog), December 1, 2025. [https://blog.arthistoricum.net/beitrag/2025/12/01/archivrecherchen-quellen-und-netzwerkanalysen-erste-einblicke](https://blog.arthistoricum.net/beitrag/2025/12/01/archivrecherchen-quellen-und-netzwerkanalysen-erste-einblicke).
 
-* Henry Keazor: „Kunstfälschungs-Forschung und Digital Humanities“, in: Kunstgeschichte im digitalen Zeitalter: Lehre – Forschung – Dissemination. Texte für Maria Effinger, hrsg. vom Beirat arthistoricum, Heidelberg 2026, S. 103–123.
+* Geraerts, Jaap, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, and Thorsten Wübbena. “Forgeries and Networks (ForNet): Data Transformations.” *DH Lab* (blog), June 27, 2025. [https://dhlab.hypotheses.org/7237](https://dhlab.hypotheses.org/7237).
+
+* Hoppe, Cara Signe. “Fälschungen und Netzwerke: Die *Mittheilungen des Museen-Verbandes* und Fälschungsnetzwerke im 20. Jahrhundert (ForNet).” *arthistoricum.net* (blog), December 18, 2024. [https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet](https://blog.arthistoricum.net/beitrag/2024/12/18/faelschungen-und-netzwerke-fornet).
 
 
+## Posters
 
-## Poster
-* Rebecca Welkens, ‘Forgeries and Networks’, Annual Conference of the Arbeitskreis Provenienzforschung e.V. (Association for Provenance Research) 2025, Bonn, September 8-10, 2025, https://doi.org/10.5281/zenodo.20485210 (Abstract), https://doi.org/10.5281/zenodo.20484912 (Poster)
+* Geraerts, Jaap, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, and Thorsten Wübbena. “Forgeries and Networks (ForNet): The *Mittheilungen des Museen-Verbandes* and Forgery Networks in the 20th Century.” Poster presented at DH Benelux 2026, Maastricht University, Maastricht, June 3–5, 2026. [https://doi.org/10.5281/zenodo.20558953](https://doi.org/10.5281/zenodo.20558953). Abstract: [https://doi.org/10.5281/zenodo.19397735](https://doi.org/10.5281/zenodo.19397735).
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: “Countering counterfeiters: The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century”, NetSciX 2026, Auckland, February 17, 2026, https://doi.org/10.5281/zenodo.20431700 (Abstract), https://doi.org/10.5281/zenodo.20431888 (Poster).
+* Geraerts, Jaap, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, and Thorsten Wübbena. “Countering Counterfeiters: The *Mittheilungen des Museen-Verbandes* and Forgery Networks in the 20th Century.” Poster presented at NetSciX 2026, Auckland, February 17, 2026. [https://doi.org/10.5281/zenodo.20431888](https://doi.org/10.5281/zenodo.20431888). Abstract: [https://doi.org/10.5281/zenodo.20431700](https://doi.org/10.5281/zenodo.20431700).
 
-* Jaap Geraerts, Henry Keazor, Demival Vasques Filho, Rebecca Welkens, Thorsten Wübbena: “Forgeries and Networks (ForNet). The Mittheilungen des Museen-Verbandes and forgery networks in the 20th century”, DH Benelux 2026, Maastricht, https://doi.org/10.5281/zenodo.19397735 (Abstract), https://doi.org/10.5281/zenodo.20558953 (Poster)
+* Welkens, Rebecca. “Forgeries and Networks.” Poster presented at the Annual Conference of the Arbeitskreis Provenienzforschung e.V. (Association for Provenance Research), Bonn, September 8–10, 2025. [https://doi.org/10.5281/zenodo.20484912](https://doi.org/10.5281/zenodo.20484912). Abstract: [https://doi.org/10.5281/zenodo.20485210](https://doi.org/10.5281/zenodo.20485210).
+
 
 ## Interviews
 
 <!--- * [Interview with Henry Keazor (SWR)](https://www.swr.de/swrkultur/kunst-und-ausstellung/aus-skandalen-lernen-kunsthistoriker-erforscht-geschichte-von-kunstfaelschungen-100.html), August 1st 2024 -- German --->
 
-* [Interview with Henry Keazor (SRF)](https://www.srf.ch/kultur/kunst/forschung-zu-faelschungen-fake-dieser-mann-kennt-die-tricks-der-meisterfaelscher), August 19th 2024 -- German
+* Keazor, Henry. “Aus dem Leben mit Kunsthistoriker Henry Keazor.” Interview. *Aus dem Leben*, SR 3, October 20, 2026. In German. [https://www.sr.de/sr/sr3/sendungen_a-z/uebersicht/guten_abend/aus_dem_leben/aus_dem_leben_mit_kunsthistoriker_henry_keazor_100.html](https://www.sr.de/sr/sr3/sendungen_a-z/uebersicht/guten_abend/aus_dem_leben/aus_dem_leben_mit_kunsthistoriker_henry_keazor_100.html).
 
-* [Interview with Henry Keazor (SR)](https://www.sr.de/sr/sr3/sendungen_a-z/uebersicht/guten_abend/aus_dem_leben/aus_dem_leben_mit_kunsthistoriker_henry_keazor_100.html), October 20th 2026 –– German
+* Keazor, Henry. “Forschung zu Fälschungen: Fake! Dieser Mann kennt die Tricks der Meisterfälscher.” Interview by Ellinor Landmann. SRF Kultur, August 19, 2024. In German. [https://www.srf.ch/kultur/kunst/forschung-zu-faelschungen-fake-dieser-mann-kennt-die-tricks-der-meisterfaelscher](https://www.srf.ch/kultur/kunst/forschung-zu-faelschungen-fake-dieser-mann-kennt-die-tricks-der-meisterfaelscher).
