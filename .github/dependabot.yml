@@ -1,0 +1,20 @@
+# Weekly update checks for the GitHub Actions used in the workflows and for the
+# npm packages of the website. Dependabot opens a pull request for each update
+# (grouped to keep the number of pull requests small).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm-minor-and-patch:
+        update-types: [minor, patch]

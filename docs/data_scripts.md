@@ -19,13 +19,13 @@ software tools.
 
 ## Getting started
 
-The workflow depends on [docker](https://www.docker.com). Make sure it is
+The workflow depends on [Docker](https://www.docker.com). Make sure it is
 installed for your platform of choice (Linux, Mac or Windows should all work).
 [Docker Desktop](https://www.docker.com/products/docker-desktop/) should work as
 well.
 
-Download the scripts repository
-[here](https://github.com/Forgeries-and-Networks/scripts/archive/refs/heads/master.zip)
+Download the
+[scripts repository as a ZIP file](https://github.com/Forgeries-and-Networks/scripts/archive/refs/heads/master.zip)
 and unpack it to a directory of your choice. Alternatively clone the repository
 if you have git installed:
 
@@ -40,9 +40,9 @@ you just unpacked:
 cd <path/to/directory>
 ```
 
-Then also download the data repository
-[here](https://github.com/Forgeries-and-Networks/data/archive/HEAD.zip)
-to a directory `data/` or use git clone instead:
+Then also download the
+[data repository as a ZIP file](https://github.com/Forgeries-and-Networks/data/archive/HEAD.zip)
+and unpack it to a directory `data/` or use git clone instead:
 
 ```bash
 git clone https://github.com/Forgeries-and-Networks/data.git ./data
@@ -84,7 +84,7 @@ alternative formats and the code to produce them, see the `formats/` directory.
 | `.graphml` | Graph format supported by many applications, most notably [Gephi](https://gephi.org/) |
 | `.rdf.ttl` | RDF (Turtle) for tools such as [Apache Jena Fuseki](https://jena.apache.org/documentation/fuseki2/), Python's [rdflib](https://pypi.org/project/rdflib/) or Ruby's [rdf](https://rubygems.org/gems/rdf) gem. JSON-LD and RDF/XML variants are included as well. |
 | `.sigma.json` | JSON format for [sigma.js](https://www.sigmajs.org/), a JavaScript library that can render the entire graph on a web page |
-| `.cy.json` | JSON format for [Cytoscape.js](https://js.cytoscape.org/), another JavaScript library for graph visualisation |
+| `.cy.json` | JSON format for [Cytoscape.js](https://js.cytoscape.org/), another JavaScript library for graph visualization |
 
 To run a fuseki server, use `./run.sh fuseki`, then go to http://localhost:3030
 with your browser and log in with username `admin` and password `1234`. You can

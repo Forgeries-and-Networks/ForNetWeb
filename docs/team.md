@@ -4,13 +4,13 @@ description: The ForNet team at Heidelberg University (IEK) and the Leibniz Inst
 
 # Team
 
-![Group photo of the ForNet team](/images/group_photo.webp)
+![Group photo of the ForNet team](/images/group_photo.webp){width=1600 height=1286 fetchpriority=high srcset="/images/group_photo-800.webp 800w, /images/group_photo.webp 1600w" sizes="(max-width: 767px) 100vw, 688px"}
 
 ---
 
 From left to right: Demival Vasques Filho, Henry Keazor, Thorsten Wübbena, Rebecca Welkens, Jaap Geraerts
 
-## Institut für Europäische Kunstgeschichte (IEK), Heidelberg University
+## Institute of European Art History (IEK), Heidelberg University
 **Henry Keazor** (PI) | [ORCID](https://orcid.org/0000-0002-0215-0577) | [Wikidata](https://www.wikidata.org/wiki/Q1606940) | [Website](https://kunst.uni-heidelberg.de/de/institut/personen/henry-keazor/)  
 **Rebecca Welkens** | [ORCID](https://orcid.org/0009-0006-5527-6065) | [Wikidata](https://www.wikidata.org/wiki/Q130368983) | [Website](https://www.kunst.uni-heidelberg.de/de/institut/personen/rebecca-welkens) 
 

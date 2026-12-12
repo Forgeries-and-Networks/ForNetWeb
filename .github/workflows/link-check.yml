@@ -1,0 +1,59 @@
+# Weekly check of all links on the website (internal and external).
+# If broken links are found, an issue "Broken links on the website" is opened
+# with the report; fix the links and close the issue.
+name: Check links
+
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Mondays, 05:17 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read  # check out the repository
+      issues: write   # open an issue with the report
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Build the site
+        run: |
+          npm ci
+          npm run docs:build
+      - name: Check links in the built pages
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # Root-relative links (/ForNetWeb/...) are resolved against the live site.
+          # localhost links belong to the local setup instructions; the hashed
+          # script and style files are skipped.
+          # 403/429: some sites block automated requests; these are not reported.
+          args: >-
+            --no-progress
+            --base-url https://forgeries-and-networks.github.io/ForNetWeb/
+            --exclude '^https?://localhost'
+            --exclude '/ForNetWeb/assets/'
+            --accept '200..=299,403,429'
+            --max-retries 3
+            'docs/.vitepress/dist/**/*.html'
+          output: ./lychee/report.md
+          fail: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Open an issue if links are broken
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
+        with:
+          title: Broken links on the website
+          content-filepath: ./lychee/report.md
+          labels: broken-links

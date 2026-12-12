@@ -6,7 +6,7 @@ const siteUrl = `https://forgeries-and-networks.github.io${base}`
 const footerMessage = `
   <span class="fornet-footer-logos">
     <a href="https://www.uni-heidelberg.de/fakultaeten/philosophie/zegk/iek/index.html" target="_blank" rel="noopener noreferrer">
-      <img src="${base}logos/hd_logo_small_16cm_rgb.png" alt="Heidelberg University – Institut für Europäische Kunstgeschichte" width="160" height="84">
+      <img src="${base}logos/hd_logo_small_16cm_rgb.png" alt="Heidelberg University – Institute of European Art History" width="160" height="84">
     </a>
     <a href="https://www.ieg-mainz.de/" target="_blank" rel="noopener noreferrer">
       <img src="${base}logos/IEG_Logo_Vektorgrafik_mit-Schriftzug_Querformat.png" alt="Leibniz Institute of European History (IEG), Mainz" width="160" height="70">
@@ -17,12 +17,15 @@ const footerMessage = `
   </span>
   <span class="fornet-footer-line">Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 531800604</span>
   <span class="fornet-footer-line">
+    Contact: <a href="mailto:digital@ieg-mainz.de">digital@ieg-mainz.de</a>
+  </span>
+  <span class="fornet-footer-line">
     <a href="${base}legal-notice">Legal notice</a> ·
     <a href="${base}legal-notice#privacy-policy">Privacy policy</a>
   </span>
   <span class="fornet-footer-line">
     Text: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> ·
-    Code: <a href="https://github.com/Forgeries-and-Networks/ForNetWeb" target="_blank" rel="noopener noreferrer">MIT</a>
+    Code: <a href="https://github.com/Forgeries-and-Networks/ForNetWeb/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>
   </span>
 `
 

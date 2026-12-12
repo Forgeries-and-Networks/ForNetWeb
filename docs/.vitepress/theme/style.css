@@ -219,3 +219,38 @@ ul.property-list {
     display: none;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Accessibility and spacing                                           */
+/* ------------------------------------------------------------------ */
+
+/* Language label of code blocks ("bash"): enough contrast (WCAG AA). */
+.vp-doc div[class*='language-'] > span.lang {
+  color: var(--vp-c-text-2);
+}
+
+/* Less empty space between the title block and the footer on the home page. */
+@media (min-width: 768px) {
+  .VPContent.is-home .VPHome {
+    margin-bottom: 48px;
+  }
+}
+
+/* Search button: on small screens only the magnifier icon is shown. The word
+   "Search" stays readable for screen readers (visually hidden instead of
+   display: none), because the button's aria-label is removed in theme/index.js. */
+@media (max-width: 767px) {
+  .VPNav .VPNavBar .DocSearch-Button .DocSearch-Button-Placeholder {
+    display: inline-block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+}

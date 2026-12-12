@@ -39,7 +39,7 @@ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA
 ## Licenses
 
 - Unless otherwise stated, **texts and images** on this website are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en).
-- **The source code** of the website is licensed under the [MIT License](https://github.com/Forgeries-and-Networks/ForNetWeb).
+- **The source code** of the website is licensed under the [MIT License](https://github.com/Forgeries-and-Networks/ForNetWeb/blob/main/LICENSE).
 - **The research data** are subject to the license information in the [data repository](https://github.com/Forgeries-and-Networks/data).
 
 The logos of Heidelberg University, the IEG and the Deutsche Forschungsgemeinschaft (DFG) are excluded from these licenses.
