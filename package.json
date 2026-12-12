@@ -5,7 +5,7 @@
     "cytoscape-cise": "^2.0.1",
     "graphology": "^0.26.0",
     "graphology-layout": "^0.6.1",
-    "sigma": "^3.0.3",
+    "sigma": "^4.0.6",
     "vitepress": "^1.6.4"
   },
   "scripts": {
