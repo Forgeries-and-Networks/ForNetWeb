@@ -25,7 +25,6 @@ export default defineConfig({
           { text: 'Talks and publications', link: '/talks_and_publications'},
           { text: 'Data and scripts', link: '/data_scripts' },
           { text: 'Sources', link: '/sources' },
-          { text: 'Zotero library', link: '/zotero' },
           { text: 'Impressum', link: '/impressum'}
         ]
       }
