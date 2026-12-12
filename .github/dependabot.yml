@@ -18,3 +18,8 @@ updates:
     groups:
       npm-minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # sigma 4 is a rewrite with a new API; the SigmaGraph component is written
+      # for sigma 3. Migrate the component deliberately before allowing sigma 4.
+      - dependency-name: sigma
+        update-types: ["version-update:semver-major"]
