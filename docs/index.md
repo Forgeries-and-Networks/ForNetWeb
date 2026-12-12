@@ -11,24 +11,20 @@ hero:
     - theme: brand
       text: About the project
       link: /about-the-project
-    - theme: brand
-      text: Team
-      link: /team
-    - theme: brand
-      text: Project partners
-      link: /project_partners
-    - theme: brand
-      text: Talks and publications
-      link: /talks_and_publications 
-    - theme: brand
-      text: Data and scripts
-      link: /data_scripts
-    - theme: brand
-      text: Sources
-      link: /sources
-    - theme: brand
-      text: Impressum
-      link: /impressum
-      
----
 
+# The main sections are reachable via the navigation bar; the cards add a short
+# description instead of repeating the menu.
+features:
+  - title: The source
+    details: Between 1899 and 1939, museum officials, art historians and dealers in Europe and North America published the forgeries they had exposed in the <i>Mittheilungen des Museen-Verbandes</i>.
+    link: /sources
+    linkText: Digitised sources
+  - title: Network analysis
+    details: ForNet captures the entries of the journal in XML and combines archival research with digital network analysis of the actors, institutions and objects involved.
+    link: /talks_and_publications
+    linkText: Talks and publications
+  - title: Research data
+    details: The project data are modelled as a Neo4j graph and exported to GraphML, RDF and JSON. This site documents the setup and the data model.
+    link: /data_scripts
+    linkText: Data and scripts
+---
