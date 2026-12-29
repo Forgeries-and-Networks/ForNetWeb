@@ -1,6 +1,7 @@
 # Weekly check of all links on the website (internal and external).
-# If broken links are found, an issue "Broken links on the website" is opened
-# with the report; fix the links and close the issue.
+# If broken links are found, the report goes into the issue "Broken links on the
+# website" (label "broken-links"): an open issue is updated, otherwise a new one is
+# opened. The issue is assigned to wuebbena. Fix the links and close the issue.
 name: Check links
 
 on:
@@ -15,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read  # check out the repository
-      issues: write   # open an issue with the report
+      issues: write   # find, open or update the issue with the report
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -50,10 +51,22 @@ jobs:
           fail: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Open an issue if links are broken
+      - name: Look for an open issue
+        id: issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # The newest open issue with the label; empty if there is none.
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label broken-links \
+            --state open --limit 1 --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - name: Update the open issue or create a new one
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
+          issue-number: ${{ steps.issue.outputs.number }}
           title: Broken links on the website
           content-filepath: ./lychee/report.md
           labels: broken-links
+          assignees: wuebbena

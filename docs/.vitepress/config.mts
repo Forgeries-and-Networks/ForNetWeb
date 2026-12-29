@@ -5,7 +5,7 @@ const siteUrl = `https://forgeries-and-networks.github.io${base}`
 
 const footerMessage = `
   <span class="fornet-footer-logos">
-    <a href="https://www.uni-heidelberg.de/fakultaeten/philosophie/zegk/iek/index.html" target="_blank" rel="noopener noreferrer">
+    <a href="https://www.kunst.uni-heidelberg.de/en" target="_blank" rel="noopener noreferrer">
       <img src="${base}logos/hd_logo_small_16cm_rgb.png" alt="Heidelberg University – Institute of European Art History" width="160" height="84">
     </a>
     <a href="https://www.ieg-mainz.de/" target="_blank" rel="noopener noreferrer">
@@ -15,7 +15,7 @@ const footerMessage = `
       <img class="fornet-logo-dfg" src="${base}logos/dfg_logo_schriftzug_blau_foerderung_en.gif" alt="Funded by DFG – Deutsche Forschungsgemeinschaft (German Research Foundation)" width="200" height="65">
     </a>
   </span>
-  <span class="fornet-footer-line">Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 531800604</span>
+  <span class="fornet-footer-line">Funded by the <span lang="de">Deutsche Forschungsgemeinschaft</span> (DFG, German Research Foundation) – Project number 531800604</span>
   <span class="fornet-footer-line">
     Contact: <a href="mailto:digital@ieg-mainz.de">digital@ieg-mainz.de</a>
   </span>

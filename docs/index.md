@@ -6,6 +6,6 @@ description: ForNet investigates the Mittheilungen des Museen-Verbandes (1899–
 hero:
   name: "Forgeries and Networks (ForNet)"
   # U+2011 (non-breaking hyphen) keeps "Museen-Verbandes" together on one line
-  text: "The Mittheilungen des Museen‑Verbandes and forgery networks in the 20th century"
+  text: "The <span lang='de'>Mittheilungen des Museen‑Verbandes</span> and forgery networks in the 20th century"
   tagline: Funded by the German Research Foundation. Project number 531800604.
 ---

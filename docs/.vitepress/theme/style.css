@@ -254,3 +254,70 @@ ul.property-list {
     border: 0;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Sources page                                                        */
+/* ------------------------------------------------------------------ */
+
+/* One entry per source: preview (image or tile) on the left, text on the right. */
+.fornet-source {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 0 28px;
+  align-items: start;
+  padding: 28px 0;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc .fornet-source h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  border-top: 0;
+}
+
+.vp-doc .fornet-source .text p {
+  margin: 8px 0;
+}
+
+/* Last line of an entry: DOI and image credit */
+.vp-doc .fornet-source .text p:last-child {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+
+.fornet-source .preview {
+  width: 140px;
+  height: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+}
+
+.fornet-source .tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 280 / 446;
+  padding: 16px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  hyphens: auto;
+}
+
+@media (max-width: 479px) {
+  .fornet-source {
+    grid-template-columns: 88px 1fr;
+    gap: 0 16px;
+  }
+
+  .fornet-source .preview {
+    width: 88px;
+  }
+
+  .fornet-source .tile {
+    padding: 8px 6px;
+    font-size: 10px;
+  }
+}
