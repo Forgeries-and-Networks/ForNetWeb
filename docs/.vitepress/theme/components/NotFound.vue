@@ -21,7 +21,7 @@ const pages = [
     <h1 class="title">Page not found</h1>
     <p class="text">
       The page you are looking for does not exist or has moved.
-      The former “Impressum” is now the
+      The former “<span lang="de">Impressum</span>” is now the
       <a :href="withBase('/legal-notice')">legal notice</a>.
     </p>
     <p class="text">

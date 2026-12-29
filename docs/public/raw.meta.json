@@ -724,18 +724,6 @@
         "endNodeElementId": "-104"
       },
       {
-        "identity": -349,
-        "start": -113,
-        "end": -110,
-        "type": "ERROR",
-        "properties": {
-          "name": "ERROR"
-        },
-        "elementId": "-349",
-        "startNodeElementId": "-113",
-        "endNodeElementId": "-110"
-      },
-      {
         "identity": -509,
         "start": -103,
         "end": -110,

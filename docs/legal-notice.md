@@ -7,7 +7,7 @@ description: Legal notice, privacy policy and licenses of the ForNet website (Le
 ## Information pursuant to Section 5 of the German Digital Services Act (DDG)
 
 Leibniz Institute of European History (IEG)  
-(Leibniz-Institut für Europäische Geschichte)  
+(<span lang="de">Leibniz-Institut für Europäische Geschichte</span>)  
 Alte Universitätsstraße 19  
 55116 Mainz  
 Germany
@@ -42,7 +42,7 @@ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA
 - **The source code** of the website is licensed under the [MIT License](https://github.com/Forgeries-and-Networks/ForNetWeb/blob/main/LICENSE).
 - **The research data** are subject to the license information in the [data repository](https://github.com/Forgeries-and-Networks/data).
 
-The logos of Heidelberg University, the IEG and the Deutsche Forschungsgemeinschaft (DFG) are excluded from these licenses.
+The logos of Heidelberg University, the IEG and the <span lang="de">Deutsche Forschungsgemeinschaft</span> (DFG) are excluded from these licenses. The cover image of the member list on the [sources page](/sources) is in the public domain.
 
 ## Liability for links
 

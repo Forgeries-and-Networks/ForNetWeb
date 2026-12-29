@@ -6,7 +6,7 @@ description: The ForNet team at Heidelberg University (IEK) and the Leibniz Inst
 organizations:
   iek:
     name: Institute of European Art History (IEK), Heidelberg University
-    url: https://www.uni-heidelberg.de/fakultaeten/philosophie/zegk/iek/index.html
+    url: https://www.kunst.uni-heidelberg.de/en
     parent: heidelberg
   heidelberg:
     type: CollegeOrUniversity
@@ -25,7 +25,7 @@ people:
     affiliation: iek
     orcid: 0000-0002-0215-0577
     wikidata: Q1606940
-    website: https://kunst.uni-heidelberg.de/de/institut/personen/henry-keazor/
+    website: https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor
   - name: Rebecca Welkens
     givenName: Rebecca
     familyName: Welkens
@@ -65,7 +65,7 @@ people:
 From left to right: Demival Vasques Filho, Henry Keazor, Thorsten Wübbena, Rebecca Welkens, Jaap Geraerts
 
 ## Institute of European Art History (IEK), Heidelberg University
-**Henry Keazor** (PI) | [ORCID](https://orcid.org/0000-0002-0215-0577) | [Wikidata](https://www.wikidata.org/wiki/Q1606940) | [Website](https://kunst.uni-heidelberg.de/de/institut/personen/henry-keazor/)  
+**Henry Keazor** (PI) | [ORCID](https://orcid.org/0000-0002-0215-0577) | [Wikidata](https://www.wikidata.org/wiki/Q1606940) | [Website](https://www.kunst.uni-heidelberg.de/de/institut/personen/henry-keazor)  
 **Rebecca Welkens** | [ORCID](https://orcid.org/0009-0006-5527-6065) | [Wikidata](https://www.wikidata.org/wiki/Q130368983) | [Website](https://www.kunst.uni-heidelberg.de/de/institut/personen/rebecca-welkens) 
 
 Student assistants (in alphabetical order): Jonas Ehinger, Julia Grimm, Anna Hermes, Anna Souhradová, Emma Wittler, Eva Zellner 
