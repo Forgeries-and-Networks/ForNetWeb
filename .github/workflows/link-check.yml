@@ -57,3 +57,4 @@ jobs:
           title: Broken links on the website
           content-filepath: ./lychee/report.md
           labels: broken-links
+          assignees: wuebbena
